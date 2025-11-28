@@ -1,0 +1,47 @@
+.container {
+    width: 600px;
+    height: 400px;
+    background-color: #7b76cc;
+    outline: 2px solid #000;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* justify-content: space-evenly; */
+}
+
+.item {
+    width: 100px;
+    /* height: 100px; */
+    /* flex-grow: 1; */
+    border: 1px solid #000;
+    /* padding-left: 30px; */
+    /* padding-top: 30px; */
+    box-sizing: border-box;
+}
+
+/*pseudo selectores*/
+/*selectores para casos especificos*/
+.container .item:first-child {
+    background-color: rgb(255, 217, 0);
+    color: #fff;
+    flex-grow: 1;
+}
+
+
+.container .item:nth-child(2) {
+    background-color: #0d7dd8ad;
+    color: #fff;
+    flex-grow: 0.5;
+}
+
+.container .item:nth-child(3) {
+    background-color: #d80dc7ad;
+    color: #fff;
+    flex-grow: 0.7;
+}
+
+.container .item:last-child {
+    background-color: rgb(9, 255, 0);
+    color: #ffffff;
+    flex-grow: 1.4;
+}
